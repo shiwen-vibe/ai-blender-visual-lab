@@ -1,0 +1,22 @@
+# Blender scene & backup files
+*.blend
+*.blend1
+*.blend2
+
+# Rendered videos, audio, and frame sequences
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.exr
+passes/
+preview/
+preview_v3/
+master_qc/
+frames_*/
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
