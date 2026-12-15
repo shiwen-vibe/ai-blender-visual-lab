@@ -1,0 +1,294 @@
+{
+  "source_video": "live_50m.mp4",
+  "source_title": "原创编程项目分享 - AI 超级智能体项目（AI 大模型应用开发）",
+  "source_author": "编程导航（鱼皮）",
+  "source_url": "https://www.bilibili.com/video/BV1UoLezKEbm",
+  "source_duration_s": 2997.16,
+  "clips": [
+    {
+      "id": "clip_01_baidu_fail",
+      "category": "C 现场翻车/踩坑避雷",
+      "start": 430.8,
+      "end": 472.1,
+      "pad_before_s": 0.0,
+      "pad_after_s": 0.0,
+      "layout": "pip",
+      "title_zh": "让AI找约会地点，竟然当场翻车？",
+      "banner_line1": "让AI找约会地点，竟然当场翻车？",
+      "banner_line2": "弹窗返回百度安全验证：工具不行，不是智能体不行",
+      "context_warning": "保留第一步搜索成功与第二步抓取失败对照、讲者「可能拦截」口头推测及「工具不行不是AI不行」结尾；画面可确认返回百度安全验证 HTML，但不能据此断言整个任务彻底失败。",
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 5.4,
+          "text": "我的另一半住上海静安区，\n先帮找 5 公里内约会地点。"
+        },
+        {
+          "start": 5.8,
+          "end": 9.1,
+          "text": "大家看这个 AI，\n它现在调用了一个工具。"
+        },
+        {
+          "start": 9.3,
+          "end": 15.3,
+          "text": "第一步调网络搜索工具，\n搜到很多地点、图片和名称。"
+        },
+        {
+          "start": 15.7,
+          "end": 20.2,
+          "text": "比如咖啡馆、运动健身房、\n还有恒隆广场，"
+        },
+        {
+          "start": 20.7,
+          "end": 25.1,
+          "text": "都在静安区附近，\n也带了各种相关信息。"
+        },
+        {
+          "start": 25.6,
+          "end": 30.9,
+          "text": "第二步它开始抓取网页，\n但这个地方它没抓到。"
+        },
+        {
+          "start": 31.3,
+          "end": 36.0,
+          "text": "因为被百度可能给拦截掉了，\n这属于纯属倒霉。"
+        },
+        {
+          "start": 36.6,
+          "end": 41.2,
+          "text": "这是你的工具不行，\n不是你的 AI 智能体不行。"
+        }
+      ]
+    },
+    {
+      "id": "clip_02_dead_loop",
+      "category": "D 高频痛点直白回答",
+      "start": 525.8,
+      "end": 573.2,
+      "pad_before_s": 0.0,
+      "pad_after_s": 0.0,
+      "layout": "pip",
+      "title_zh": "AI智能体反复调工具怎么办？",
+      "banner_line1": "AI智能体陷入死循环怎么办？",
+      "banner_line2": "Cursor 与 Agent 常见问题：三种防循环思路",
+      "context_warning": "保留「有时候/可能」限定词，明确这 3 种为防循环设计思路，现场未做极限验证。",
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 5.1,
+          "text": "用 Cursor 这类编程工具，\nAI 有时会陷入死循环。"
+        },
+        {
+          "start": 5.5,
+          "end": 11.0,
+          "text": "自己开发超级智能体时，\n也可能会遇到这种情况。"
+        },
+        {
+          "start": 11.4,
+          "end": 16.9,
+          "text": "它会不断调同样工具，\n20、30 步可能都完不成。"
+        },
+        {
+          "start": 17.2,
+          "end": 24.7,
+          "text": "怎么解决？用循环中断，\n比如重复内容检测来跳出。"
+        },
+        {
+          "start": 25.1,
+          "end": 32.5,
+          "text": "先等它跑着，猜猜要几步？\n我估计至少得执行 10 步。"
+        },
+        {
+          "start": 33.0,
+          "end": 39.8,
+          "text": "也可以改 Prompt 限步数，\n让它别想那么多。"
+        },
+        {
+          "start": 40.1,
+          "end": 47.2,
+          "text": "或者调低模型温度参数，\n别让它太发散，都可以。"
+        }
+      ]
+    },
+    {
+      "id": "clip_03_pdf_demo",
+      "category": "E 画面演示高潮点",
+      "start": 719.2,
+      "end": 782.5,
+      "pad_before_s": 0.0,
+      "pad_after_s": 0.0,
+      "layout": "pip",
+      "title_zh": "AI跑到第9步，现场输出约会PDF",
+      "banner_line1": "AI跑到第9步，现场输出约会PDF",
+      "banner_line2": "不止约会攻略，图片外链也留了后续改法",
+      "context_warning": "保留最后讲者坦诚指出 PDF 图片外链未自动加载及下载转换思路，不把半成品夸成全自动成品。",
+      "subtitles": [
+        {
+          "start": 0.1,
+          "end": 3.2,
+          "text": "只能做约会内容吗？\n当然不止约会内容！"
+        },
+        {
+          "start": 3.6,
+          "end": 9.0,
+          "text": "我只输了这一句 Prompt，\n没加任何系统预设。"
+        },
+        {
+          "start": 9.2,
+          "end": 18.3,
+          "text": "你也可以改成自己任务，\n比如写 Python 做数据分析。"
+        },
+        {
+          "start": 18.9,
+          "end": 23.5,
+          "text": "用过 Cursor 或 Manus，\n应该都很熟悉这种模式。"
+        },
+        {
+          "start": 23.8,
+          "end": 27.2,
+          "text": "大家看，它现在直接\n生成了一个 PDF 文件。"
+        },
+        {
+          "start": 27.6,
+          "end": 34.8,
+          "text": "因为要求以 PDF 输出，\n点开看这份 date_plan。"
+        },
+        {
+          "start": 36.5,
+          "end": 41.7,
+          "text": "图片估计没法直接加载，\n因为生成的是 Markdown。"
+        },
+        {
+          "start": 45.2,
+          "end": 51.9,
+          "text": "最终把攻略排成了 PDF，\n只是图片外链需多走一步。"
+        },
+        {
+          "start": 52.1,
+          "end": 63.0,
+          "text": "把图片链接下载再转图，\n这类小改法其实很简单。"
+        }
+      ]
+    },
+    {
+      "id": "clip_04_agent_arch",
+      "category": "B 1分钟实操步骤/架构拆解",
+      "start": 2042.5,
+      "end": 2112.4,
+      "pad_before_s": 0.0,
+      "pad_after_s": 0.0,
+      "layout": "pip",
+      "title_zh": "70秒看懂AI请求怎么走完一条链路",
+      "banner_line1": "70秒看懂AI请求怎么走完一条链路",
+      "banner_line2": "前端入口、Advisors拦截器、大模型与日志",
+      "context_warning": "本段只讲架构上半段请求链路（入口→前置拦截器→模型→后置拦截器），底层 RAG/Tools/MCP 细节在后文展开。",
+      "subtitles": [
+        {
+          "start": 0.0,
+          "end": 7.4,
+          "text": "看起来只是个 AI 应用，\n架构设计其实挺复杂。"
+        },
+        {
+          "start": 7.9,
+          "end": 15.1,
+          "text": "先看这张图：最底下\n是要开发的 AI 服务，"
+        },
+        {
+          "start": 15.6,
+          "end": 23.1,
+          "text": "上面网页、小程序或 App，\n都能统一调这套服务。"
+        },
+        {
+          "start": 23.6,
+          "end": 31.8,
+          "text": "用户请求大模型之前，\n会先过 Advisors 拦截器。"
+        },
+        {
+          "start": 32.0,
+          "end": 37.4,
+          "text": "包含前置、环绕和后置\n这三类拦截器，"
+        },
+        {
+          "start": 37.8,
+          "end": 46.0,
+          "text": "比如 ReReading（Re2）\n和安全守卫拦截器。"
+        },
+        {
+          "start": 46.3,
+          "end": 59.0,
+          "text": "过前置后用 ChatClient，\n对接本地或云端大模型。"
+        },
+        {
+          "start": 59.5,
+          "end": 69.6,
+          "text": "拿到回复再过后置拦截器，\n保存会话并输出日志。"
+        }
+      ]
+    },
+    {
+      "id": "clip_05_rereading_trick",
+      "category": "A 反常识结论/金句",
+      "start": 2412.5,
+      "end": 2495.8,
+      "pad_before_s": 0.0,
+      "pad_after_s": 0.0,
+      "layout": "pip",
+      "title_zh": "把问题让AI复读两遍，会更好理解吗？",
+      "banner_line1": "把问题让AI复读两遍，会更好理解吗？",
+      "banner_line2": "ReReading (Re2) 演示：多花成本换理解",
+      "context_warning": "保留「成本增加」「只对有一些问题有效」的限定，本段为讲者现场演示与经验介绍，未做准确率对比测试。",
+      "subtitles": [
+        {
+          "start": 0.5,
+          "end": 8.9,
+          "text": "把提示词喂给 AI 之前，\n先过本地 Re2 拦截器。"
+        },
+        {
+          "start": 9.3,
+          "end": 16.6,
+          "text": "先把用户输入给 AI 的\n提示词做一次优化。"
+        },
+        {
+          "start": 17.0,
+          "end": 27.5,
+          "text": "先提前给大家讲一下，\n举个现成的小例子："
+        },
+        {
+          "start": 28.5,
+          "end": 43.0,
+          "text": "原本你只给 AI 输一句，\n查程序员鱼皮原创项目。"
+        },
+        {
+          "start": 44.0,
+          "end": 53.5,
+          "text": "经过 Re2 拦截器改写后，\n会在原问题后加一句："
+        },
+        {
+          "start": 54.0,
+          "end": 60.5,
+          "text": "「请再次阅读这个问题」，\n再把原查询拼回来。"
+        },
+        {
+          "start": 61.0,
+          "end": 66.8,
+          "text": "其实就是把用户问题\n原样重复强调了一遍。"
+        },
+        {
+          "start": 67.3,
+          "end": 71.1,
+          "text": "你可能会好奇：这样\n成本不是增加一倍吗？"
+        },
+        {
+          "start": 71.2,
+          "end": 78.0,
+          "text": "但有一些问题能让 AI\n更好理解、回答更准。"
+        },
+        {
+          "start": 78.3,
+          "end": 82.8,
+          "text": "这就是 AI 开发里的\n一种提示词优化技巧。"
+        }
+      ]
+    }
+  ]
+}
